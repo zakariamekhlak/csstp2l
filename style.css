@@ -1,0 +1,48 @@
+.ex{
+
+    color:rgb(255, 249, 239);
+    font-size: xx-large;
+ 
+}
+
+.para{
+    color:rgb(255, 255, 255);
+    box-shadow: 12px 0px 40px  blue ;
+    border-radius:40px 40px 40px 40px;
+    border:2px solid black;
+    margin:60px;
+    font-family:verdana;
+    background:rgb(255, 205, 105);
+    padding:20px;
+    font-style:italic;
+    inline-size:500px;
+    margin-inline-start:150px;
+    inline-size: 900px;
+     background-image:linear-gradient(to left, orange , blue);
+}
+.q{
+ display:flex;  
+
+}
+.d{
+   
+    inline-size: 60px;
+    block-size: 50px;
+    border:1px white solid;
+    border-radius:40px 40px 40px 40px;
+}
+.body{
+    background-image: url(5380132_3dad.webp);
+    background-size: cover;
+}
+.p{
+    display:flex;
+}
+.w{
+  
+    inline-size: 60px;
+    block-size: 50px;
+    border:1px white solid;
+    border-radius:40px 40px 40px 40px;
+
+}
